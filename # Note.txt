@@ -1,0 +1,19 @@
+# Ocean Fresh Seafood POS
+
+## Requirements
+- Visual Studio 2019/2022
+- .NET Framework 4.8
+- MySQL 8.0
+- SAP Crystal Reports for Visual Studio
+- MySql.Data NuGet package
+
+## Setup
+1. Import `seafood_pos.sql` into MySQL Workbench
+2. Open `Sea_Food.sln` in Visual Studio
+3. Restore NuGet packages (right-click solution → Restore NuGet Packages)
+4. Update the connection string in `modGlobals.vb` if needed
+5. Build and run
+
+## Default Accounts
+- Admin: username `admin` / password `Admin@123`
+- Employee: username `emp1` / password `Emp@123`
